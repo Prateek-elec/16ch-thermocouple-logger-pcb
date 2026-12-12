@@ -127,6 +127,25 @@ The most-used width is **7.9 mil**. Both outer layers run mostly horizontal. Of 
 
 The board was opened read-only in PADS Professional through its automation interface. Traces, vias, pads, plane outlines and part outlines were exported, then drawn and measured with Python and matplotlib. Nothing was changed or saved in the board. The screenshots in this README come straight from PADS Professional; any silkscreen text that names the client's product was blacked out.
 
+## Applications
+
+- Multi-channel temperature monitoring for furnaces, ovens and process lines
+- Industrial data logging over RS-485 / Modbus
+- Precision analog layout reference
+
+## FAQ
+
+<details><summary><b>Why isolation on RS-485?</b></summary>
+
+Long industrial cable runs see ground differences and noise; isolation protects the measurement and the MCU.
+
+</details>
+
+## Related searches
+
+If you were looking for any of these, you are in the right place: **thermocouple logger PCB** · **16 channel temperature DAQ** · **LTC2983 PCB layout** · **RS485 temperature logger** · **industrial temperature monitoring board**.
+
+
 ## More layouts
 
 <table>
