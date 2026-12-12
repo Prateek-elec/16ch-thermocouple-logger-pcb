@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="docs/banner.png" alt="PADS layout W009" width="100%"/>
+<img src="docs/banner.png" alt="16-Channel Thermocouple Logger" width="100%"/>
 
-**W009: a 4-layer, ≈ 318 × 148 mm PCB layout with 383 parts and 286 nets, placed and routed in Siemens PADS Professional.**
+**16-channel thermocouple temperature logger with RS-485 and LCD. A 4-layer, ≈ 318 × 148 mm PCB layout with 383 parts and 286 nets, placed and routed in Siemens PADS Professional.**
 
 ![layers](https://img.shields.io/badge/layers-4-a855f7?style=for-the-badge)
 ![parts](https://img.shields.io/badge/parts-383-3b82f6?style=for-the-badge)
